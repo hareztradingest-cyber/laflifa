@@ -478,7 +478,7 @@ function render(flash, popOnly){
   let h = installBanner();
 
   if (!total){
-    h += `<div class="empty"><img src="icon-192.png" alt="لفلفه" style="width:84px;height:84px;border-radius:20px;box-shadow:var(--shadow)"><h2>القائمة فاضية</h2>
+    h += `<div class="empty"><img src="mascot.jpg" alt="لفلفه" style="width:min(62vw,240px);height:auto;aspect-ratio:1;border-radius:28px;box-shadow:var(--shadow);display:block;margin:0 auto"><h2>القائمة فاضية</h2>
       <p>اكتب الأغراض تحت، أو الصق رسالة الواتساب كاملة وأنا أرتبها على الأقسام.</p>
       <div class="acts"><button class="btn" data-act="paste">📋 الصق رسالة</button></div></div>`;
     const usual = usualItems(14);
